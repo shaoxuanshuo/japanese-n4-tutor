@@ -1,0 +1,12 @@
+{
+  "start_date": "YYYY-MM-DD",
+  "total_days": 0,
+  "vocab_learned": [
+    {"word": "会議", "reading": "かいぎ", "meaning": "会议", "type": "名词", "day": 1},
+    {"word": "予定", "reading": "よてい", "meaning": "预定/计划", "type": "名词", "day": 1}
+  ],
+  "error_words": [
+    {"word": "壊れる", "reading": "こわれる", "note": "自动词/他动词对，需区分"}
+  ],
+  "sessions": []
+}
